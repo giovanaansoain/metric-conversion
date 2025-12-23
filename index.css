@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: Inter;
+}
+
+#metric-container {
+    margin: 0;
+    background-color: #6943FF;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#metric-container h1 {
+    margin: 0 0 16px 0;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 38px;
+    text-align: center;
+}
+
+#metric-container input {
+    width: 4ch;
+    height: 80px;
+    padding: 8px 24px;
+    margin: 16px 0 16px 0;
+    border: 2px solid rgba(178, 149, 255, 1);
+    border-radius: 5px;
+    background-color: transparent;
+    color: #FFFFFF;
+    text-align: center;
+    font-weight: 800;
+    font-size: 58px;
+    text-align: center;
+    position: relative;
+}
+
+#metric-container input::placeholder {
+    color: rgba(200, 200, 200, 1);
+}
+
+#metric-container input[type="number"]::-webkit-inner-spin-button {
+  padding: 2px 2px; /* room for arrows on right */
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.35);
+  background: #5b52ff;
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 60%;
+}
+
+#metric-container button {
+    padding: 8px 24px;
+    margin: 16px 0 0 0;
+    background-color: #FFFFFF;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+}
+#metric-container button:disabled {
+    opacity: 0.7;
+}
+
+#conversion-conatiner {
+    padding: 32px 24px;
+    background-color: rgba(244, 244, 244, 1);
+}
+
+.conversion-card {
+    background-color: rgba(255, 255, 255, 1);
+    border: none;
+    border-radius: 5px;
+    padding: 32px 0;
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.conversion-label {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 20px;
+    text-align: center;
+    color: rgba(90, 83, 123, 1);
+    margin: 6px 0;
+}
+
+.conversion-value {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: rgba(53, 53, 53, 0.8);
+    margin: 6px 0;
+}

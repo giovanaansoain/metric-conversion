@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        
+        <!-- METRIC CONTAINER -->
+        <div id="metric-container">
+            <h1>Metric/Imperial Unit Conversion</h1>
+            <input id="input-el" alt="Metric imperial unit conversion input" type="number" placeholder="20">
+            <button disabled type="button" id="btn-el">Convert</button>
+        </div>
+        
+        <!-- CONVERSION CONATINER -->
+        <div id="conversion-conatiner">
+            
+            <!-- METER / FEET -->
+            <div class="conversion-card" id="meter-feet">
+                <p class="conversion-label">Length (Meter/Feet)</p>
+                <p class='conversion-value'></p>
+            </div>
+            
+            <!-- LITERS / GALLONS -->
+            <div class="conversion-card" id="liters-gallons">
+                <p class="conversion-label">Volume (Liters/Gallons)</p>
+                <p class='conversion-value'></p>
+        </div>
+            
+            <!-- KILO / POUNDS -->
+             <div class="conversion-card" id="kilo-pounds">
+                <p class="conversion-label">Mass (Kilograms/Pounds)</p>
+                <p class='conversion-value'></p>
+            </div>
+            
+        <script src="index.js"></script>
+    </body>
+</html>

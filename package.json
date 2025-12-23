@@ -1,0 +1,15 @@
+{
+  "name": "Scrim-s04ja66",
+  "description": "https://scrimba.com/learn-javascript-c0v/~05h/s0qrjimgl3/head",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "^4.5.0"
+  },
+  "devDependencies": {}
+}
